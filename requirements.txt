@@ -1,0 +1,12 @@
+litellm
+openai
+pyspark
+dbt-core
+dbt-snowflake
+snowflake-connector-python
+snowflake-sqlalchemy
+streamlit
+pandas
+pydantic
+python-dotenv
+faker
